@@ -39,7 +39,7 @@ section.page-header {
 
     &::after {
       content: "";
-      background: rgba(29, 23, 64, 0.98);
+      background: rgba(29, 23, 64, 1);
       position: absolute;
       width: 58%;
       height: calc(100% - 1rem);
