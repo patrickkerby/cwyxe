@@ -21,8 +21,9 @@ section.page-header {
       margin: 5rem auto;
 
       &::after {
-        width: 85%;
-        transform: skewX(-20deg);
+        width: 60%;
+        left: 0;
+        // transform: skewX(-20deg);
       }
     }
 
@@ -38,12 +39,12 @@ section.page-header {
 
     &::after {
       content: "";
-      background: rgba(29, 23, 64, 0.8);
+      background: rgba(29, 23, 64, 0.98);
       position: absolute;
-      width: 67%;
+      width: 58%;
       height: calc(100% - 1rem);
-      transform: skewX(-27deg);
-      left: -25%;
+      // transform: skewX(-27deg);
+      left: 0;
       top: 0;
       z-index: -1;
     }
@@ -163,7 +164,8 @@ section.page-header {
     object-fit: cover;
     position: absolute;
     z-index: -1;
-    width: 100%;
+    right: 0;
+    width: 55%;
     height: 100%;
     margin: 0;
   }
