@@ -244,7 +244,7 @@ add_action('facetwp_scripts', function () {
         }
    
         let icon_default = {
-          url: {!! json_encode(get_stylesheet_directory_uri() . '/resources/images/map-icons/CWS-map-icon-single.svg') !!},
+          url: <?php echo wp_json_encode(get_stylesheet_directory_uri() . '/resources/images/map-icons/CWS-map-icon-single.svg'); ?>,
           scaledSize: {
             width: 24,
             height: 32
@@ -252,7 +252,7 @@ add_action('facetwp_scripts', function () {
         };
 
         let icon_active = {
-          url: {!! json_encode(get_stylesheet_directory_uri() . '/resources/images/map-icons/CWS-map-icon-selected.svg') !!},
+          url: <?php echo wp_json_encode(get_stylesheet_directory_uri() . '/resources/images/map-icons/CWS-map-icon-selected.svg'); ?>,
           scaledSize: {
             width: 24,
             height: 32
